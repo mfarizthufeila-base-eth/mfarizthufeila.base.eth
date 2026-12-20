@@ -1,96 +1,88 @@
 <!doctype html>
 <html lang="en">
   <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="mfarizthufeila.base.eth">
-    <meta name="theme-color" content="#0a0b10">
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0a0b14" />
+    <meta
+      name="description"
+      content="The onchain home for mfarizthufeila.base.eth."
+    />
     <title>mfarizthufeila.base.eth</title>
-    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22><rect width=%2264%22 height=%2264%22 rx=%2216%22 fill=%22%230a0b10%22/><circle cx=%2232%22 cy=%2232%22 r=%2214%22 fill=%22%238da8ff%22/></svg>">
-    <style>
-      :root {
-        color-scheme: dark;
-        font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-        background: #0a0b10;
-        color: #f7f7fb;
-        --accent: #8da8ff;
-        --muted: #aeb2c0;
-      }
-
-      * {
-        box-sizing: border-box;
-      }
-
-      body {
-        min-height: 100vh;
-        min-height: 100svh;
-        margin: 0;
-        display: grid;
-        place-items: center;
-        overflow-x: hidden;
-        background:
-          radial-gradient(circle at 20% 15%, rgba(64, 115, 255, 0.22), transparent 32rem),
-          radial-gradient(circle at 80% 85%, rgba(128, 86, 255, 0.12), transparent 28rem),
-          #0a0b10;
-      }
-
-      main {
-        width: min(42rem, calc(100% - 2rem));
-        margin: 1rem;
-        padding: clamp(2.25rem, 8vw, 4.5rem) clamp(1.25rem, 6vw, 3rem);
-        text-align: center;
-        border: 1px solid rgba(255, 255, 255, 0.08);
-        border-radius: 1.5rem;
-        background: rgba(10, 11, 16, 0.72);
-        box-shadow: 0 1.5rem 5rem rgba(0, 0, 0, 0.28);
-        backdrop-filter: blur(12px);
-        -webkit-backdrop-filter: blur(12px);
-      }
-
-      h1 {
-        margin: 0;
-        font-size: clamp(2rem, 8vw, 4.25rem);
-        line-height: 1;
-        letter-spacing: -0.05em;
-        overflow-wrap: anywhere;
-        text-wrap: balance;
-      }
-
-      p {
-        margin: 1.25rem 0 0;
-        color: var(--muted);
-        font-size: clamp(1rem, 3vw, 1.125rem);
-        letter-spacing: 0.14em;
-        text-transform: uppercase;
-      }
-
-      p::before {
-        content: "";
-        display: block;
-        width: 3rem;
-        height: 2px;
-        margin: 0 auto 1.25rem;
-        border-radius: 999px;
-        background: var(--accent);
-      }
-
-      @media (max-width: 30rem) {
-        main {
-          border-radius: 1rem;
-        }
-      }
-
-      @media (prefers-reduced-motion: reduce) {
-        * {
-          scroll-behavior: auto !important;
-        }
-      }
-    </style>
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%233159ff'/%3E%3Cpath d='M17 36h30M32 16v32' stroke='white' stroke-width='5' stroke-linecap='round'/%3E%3C/svg%3E"
+    />
+    <link rel="stylesheet" href="./styles.css" />
   </head>
   <body>
+    <div class="noise" aria-hidden="true"></div>
     <main>
-      <h1>mfarizthufeila.base.eth</h1>
-      <p>Base</p>
+      <nav aria-label="Primary navigation">
+        <a class="brand" href="#top" aria-label="mfarizthufeila.base.eth home">
+          <span class="brand-mark" aria-hidden="true"></span>
+          <span>MF</span>
+        </a>
+        <a class="status" href="#identity">
+          <span class="status-dot" aria-hidden="true"></span>
+          Base identity
+        </a>
+      </nav>
+
+      <section class="hero" id="top">
+        <p class="eyebrow">ONCHAIN IDENTITY / BASE</p>
+        <h1>
+          <span>mfarizthufeila</span>
+          <span class="muted">.base.eth</span>
+        </h1>
+        <p class="intro">
+          One name for a global onchain presence. Simple, portable, and built
+          for the open internet.
+        </p>
+        <div class="actions">
+          <a
+            class="button button-primary"
+            href="https://www.base.org/names"
+            target="_blank"
+            rel="noreferrer"
+          >
+            Explore Base Names
+            <span aria-hidden="true">↗</span>
+          </a>
+          <button class="button button-secondary" id="copy-name" type="button">
+            <span id="copy-label">Copy name</span>
+            <span aria-hidden="true">⧉</span>
+          </button>
+        </div>
+      </section>
+
+      <section class="identity" id="identity" aria-labelledby="identity-heading">
+        <div>
+          <p class="label">IDENTITY</p>
+          <h2 id="identity-heading">A name with a network.</h2>
+        </div>
+        <dl>
+          <div>
+            <dt>Network</dt>
+            <dd>Base</dd>
+          </div>
+          <div>
+            <dt>Standard</dt>
+            <dd>Ethereum Name Service</dd>
+          </div>
+          <div>
+            <dt>Format</dt>
+            <dd>Human-readable</dd>
+          </div>
+        </dl>
+      </section>
     </main>
+
+    <footer>
+      <p>mfarizthufeila.base.eth</p>
+      <p>Built on Base</p>
+    </footer>
+
+    <script src="./script.js"></script>
   </body>
 </html>
