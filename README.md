@@ -1,2 +1,3 @@
 # mfarizthufeila.base.eth
-Base
+
+A static Base identity page.
